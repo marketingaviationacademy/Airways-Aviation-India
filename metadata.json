@@ -1,0 +1,6 @@
+{
+  "name": "Airways Aviation Academy – Hyderabad",
+  "description": "Official website for Airways Aviation Academy – Hyderabad, India. Explore pilot training, DGCA Ground School, aircraft fleet, global achievements, and admissions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

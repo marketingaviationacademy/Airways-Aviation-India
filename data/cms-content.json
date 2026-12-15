@@ -1,0 +1,632 @@
+{
+  "hero": {
+    "headline": "YOUR DREAM. OUR DIRECTION.",
+    "supportingText": "Structured pilot training and international aviation education at Airways Aviation Academy – Hyderabad.",
+    "backgroundImage": "/src/assets/images/hero_aircraft_flight_1794825507022.jpg",
+    "campusTag": "Hyderabad Academy · India",
+    "logoUrl": "/assets/aistudio/airways-aviation-academy_637de75fef046_f0564dbd.png"
+  },
+  "about": {
+    "title": "International Standard in Pilot Education",
+    "subtitle": "Airways Aviation Academy – Hyderabad, India",
+    "paragraphs": [
+      "Airways Aviation is an international aviation training organisation backed by more than 45 years of global experience preparing commercial pilots, cabin crew, and aviation specialists.",
+      "Our Banjara Hills, Hyderabad academy delivers structured DGCA Ground School and Aviation Foundation instruction, connecting aspiring cadets with international flight training pathways."
+    ],
+    "campusHighlights": [],
+    "image": "/src/assets/images/campus_hyderabad_classroom_1794825509292.jpg",
+    "imageCaption": "Airways Aviation Academy Ground School — Hyderabad."
+  },
+  "globalAchievementsNote": "Figures reflect Airways Aviation Group’s international legacy across all operating academies, distinct from the Hyderabad campus alone.",
+  "globalAchievements": [
+    {
+      "id": "years-experience",
+      "value": 45,
+      "suffix": "+",
+      "label": "Years of Experience.",
+      "image": "/src/assets/images/metric_sky_aircraft_1794825506533.jpg",
+      "imageAlt": "Training aircraft flying above clouds representing 45+ years of aviation experience"
+    },
+    {
+      "id": "commercial-pilots",
+      "value": 12000,
+      "suffix": "+",
+      "label": "Trained Commercial Airline Pilots.",
+      "image": "/src/assets/images/metric_glass_cockpit_1794825508212.jpg",
+      "imageAlt": "Modern glass cockpit flight instruments representing 12,000+ trained airline pilots"
+    },
+    {
+      "id": "cabin-ground-maintenance",
+      "value": 30000,
+      "suffix": "+",
+      "label": "Cabin, Ground & Maintenance Graduates.",
+      "image": "/src/assets/images/metric_aviation_crew_1794825507656.jpg",
+      "imageAlt": "Aviation cabin crew, pilots, and maintenance engineers on airport apron"
+    },
+    {
+      "id": "aircraft-fleet",
+      "value": 100,
+      "suffix": "+",
+      "label": "Aircraft in Fleet.",
+      "image": "/src/assets/images/metric_fleet_lineup_1794825508022.jpg",
+      "imageAlt": "Lineup of training aircraft parked along airport tarmac"
+    },
+    {
+      "id": "training-locations",
+      "value": 10,
+      "suffix": "+",
+      "label": "Training & School Locations.",
+      "image": "/src/assets/images/metric_instructor_briefing_1794825507839.jpg",
+      "imageAlt": "Flight instructor and student pilot inside dual-control cockpit"
+    },
+    {
+      "id": "simulators",
+      "value": 15,
+      "suffix": "+",
+      "label": "Simulators.",
+      "image": "/src/assets/images/metric_flight_simulator_1794825509313.jpg",
+      "imageAlt": "Professional commercial flight simulator bay with runway visual"
+    }
+  ],
+  "highlights": [
+    {
+      "id": "hl-structured-training",
+      "indexLabel": "01",
+      "title": "Structured Pilot Training",
+      "description": "A clear learning pathway towards professional pilot training.",
+      "category": "Training Pathway",
+      "image": "/src/assets/images/commitment_pilot_pathway_1794903189831.jpg"
+    },
+    {
+      "id": "hl-ground-school",
+      "indexLabel": "02",
+      "title": "Dedicated Ground School",
+      "description": "Aviation-focused theoretical learning.",
+      "category": "Academic Core",
+      "image": "/src/assets/images/campus_hyderabad_classroom_1794825509292.jpg"
+    },
+    {
+      "id": "hl-flight-exposure",
+      "indexLabel": "03",
+      "title": "Flight Training Exposure",
+      "description": "Practical aviation learning and flight training opportunities.",
+      "category": "Flight Operations",
+      "image": "/src/assets/images/commitment_flight_training_1794903190515.jpg"
+    },
+    {
+      "id": "hl-multi-engine",
+      "indexLabel": "04",
+      "title": "Multi-Engine Training",
+      "description": "Exposure to multi-engine aircraft training.",
+      "category": "Diamond DA42 Flight Deck",
+      "image": "/src/assets/images/da42_twin_cockpit_1794903190513.jpg"
+    },
+    {
+      "id": "hl-career-guidance",
+      "indexLabel": "05",
+      "title": "Career Guidance",
+      "description": "Guidance throughout the aviation training journey.",
+      "category": "Mentorship",
+      "image": "/src/assets/images/commitment_career_mentorship_1794903190403.jpg"
+    },
+    {
+      "id": "hl-international",
+      "indexLabel": "06",
+      "title": "International Learning Environment",
+      "description": "Exposure to a global aviation training network.",
+      "category": "Global Network",
+      "image": "/src/assets/images/commitment_international_network_1794903190808.jpg"
+    }
+  ],
+  "fleetGlobalNote": "Global group fleet exceeds 100 aircraft across international bases. Local training allocations and verified aircraft models are editable below.",
+  "fleet": [
+    {
+      "id": "single-engine-piston",
+      "modelName": "Cessna 172 Single-Engine Trainer",
+      "scope": "Training Platform",
+      "shortDescription": "Primary single-engine Cessna training aircraft supporting VFR circuits, instrument basics, and cross-country navigation.",
+      "trainingPurpose": "Ab-initio flight manoeuvres, solo phases, and cross-country navigation.",
+      "specifications": [
+        {
+          "label": "Aircraft",
+          "value": "Cessna 172 Skyhawk"
+        },
+        {
+          "label": "Flight Deck",
+          "value": "Garmin G1000 Dual-Display Cockpit"
+        }
+      ],
+      "exteriorImage": "/src/assets/images/commitment_flight_training_1794903190515.jpg",
+      "cockpitImage": "/src/assets/images/cessna_172_cockpit_1795677426014.jpg",
+      "isEditablePlaceholder": false
+    },
+    {
+      "id": "multi-engine-piston",
+      "modelName": "Diamond DA42 Multi-Engine Trainer",
+      "scope": "Multi-Engine Training",
+      "shortDescription": "Twin-engine Garmin G1000 aircraft built for multi-engine rating (MER), asymmetric drills, and IFR proficiency.",
+      "trainingPurpose": "Multi-Engine Rating (MER), IFR procedures, and commercial flight checks.",
+      "specifications": [
+        {
+          "label": "Aircraft",
+          "value": "Diamond DA42 Twin Star"
+        },
+        {
+          "label": "Flight Deck",
+          "value": "Garmin G1000 Dual-Display Glass Cockpit"
+        }
+      ],
+      "exteriorImage": "/src/assets/images/hero_aircraft_flight_1794825507022.jpg",
+      "cockpitImage": "/src/assets/images/da42_twin_cockpit_1794903190513.jpg",
+      "isEditablePlaceholder": false
+    },
+    {
+      "id": "global-fleet-apron",
+      "modelName": "Standardised International Fleet",
+      "scope": "Global Fleet",
+      "shortDescription": "Over 100 aircraft maintained across Airways Aviation international training locations.",
+      "trainingPurpose": "Consistent progression from ground instruction to international flight lines.",
+      "specifications": [
+        {
+          "label": "Global Fleet",
+          "value": "100+ Aircraft Network-Wide"
+        },
+        {
+          "label": "Simulators",
+          "value": "15+ Training Devices Globally"
+        }
+      ],
+      "exteriorImage": "/src/assets/images/metric_fleet_lineup_1794825508022.jpg",
+      "cockpitImage": "/src/assets/images/metric_flight_simulator_1794825509313.jpg",
+      "isEditablePlaceholder": true
+    }
+  ],
+  "coursesNote": "Hover over or tap any course card to view full programme details and requirements.",
+  "courses": [
+    {
+      "id": "foundation-course",
+      "courseNumber": "01",
+      "name": "Foundation Course",
+      "category": "Admission Programme",
+      "duration": "30–35 Business Days",
+      "shortIntro": "Aviation basics for everyone, with no age limit.",
+      "footnote": "Free with CPL Abroad or CPL DGCA.",
+      "eligibility": "Open to everyone, with no age limit.",
+      "learningAreas": [],
+      "subjectsHeading": "FOUNDATION COURSE SUBJECTS (9 SUBJECTS)",
+      "subjects": [
+        "Aerodynamics",
+        "Aircraft Systems",
+        "Aviation Weather",
+        "Navigation",
+        "Flight Rules and Air Law",
+        "Radio Communication and ATC",
+        "Aviation English",
+        "Operations and Performance",
+        "Flight Simulator Training"
+      ],
+      "overview": "Aviation basics for everyone, with no age limit. Free with CPL Abroad or CPL DGCA."
+    },
+    {
+      "id": "cadet-preparation-program",
+      "courseNumber": "02",
+      "name": "Cadet Preparation Program",
+      "category": "Admission Programme",
+      "duration": "2–3 Months",
+      "shortIntro": "Preparation for airline cadet selection, including:",
+      "eligibility": "Aspiring cadets preparing for airline cadet programmes.",
+      "learningAreas": [
+        "Maths",
+        "Physics",
+        "English",
+        "Aptitude",
+        "ADAPT or Compass skill tests",
+        "Mock group discussions",
+        "Interview preparation"
+      ],
+      "overview": "Preparation for airline cadet selection covering Maths, Physics, English, Aptitude, ADAPT or Compass skill tests, mock group discussions, and interview preparation."
+    },
+    {
+      "id": "cpl-abroad",
+      "courseNumber": "03",
+      "name": "CPL Abroad",
+      "category": "Admission Programme",
+      "duration": "4 Months",
+      "shortIntro": "CPL ground training for flying overseas.",
+      "footnote": "Foundation Course included free.",
+      "eligibility": "10+2 with Physics & Mathematics and Aviation Medical.",
+      "learningAreas": [],
+      "subjectsHeading": "CPL ABROAD – 3+1 SUBJECTS",
+      "syllabusSections": [
+        {
+          "title": "3 CORE SUBJECTS",
+          "startNumber": 1,
+          "items": [
+            "Air Navigation",
+            "Aviation Meteorology",
+            "Air Regulations"
+          ]
+        },
+        {
+          "title": "+1 COMPLIMENTARY SUBJECT",
+          "startNumber": 4,
+          "highlight": true,
+          "items": [
+            "Technical Specific"
+          ]
+        }
+      ],
+      "overview": "CPL ground training for flying overseas. Foundation Course included free."
+    },
+    {
+      "id": "cpl-dgca-oriented",
+      "courseNumber": "04",
+      "name": "CPL DGCA-Oriented",
+      "category": "Admission Programme",
+      "duration": "6–7 Months",
+      "shortIntro": "DGCA-aligned CPL ground training.",
+      "footnote": "Training aircraft pathway: Diamond DA40 or Cessna 172. Foundation Course included free.",
+      "eligibility": "10+2 with Physics & Mathematics and DGCA Class 1/2 Medical.",
+      "learningAreas": [],
+      "subjectsHeading": "DGCA Ground School Subjects",
+      "subjects": [
+        "Air Regulations",
+        "Air Navigation",
+        "Aviation Meteorology",
+        "Technical General",
+        "Technical Specific"
+      ],
+      "complimentarySubject": "Technical Specific",
+      "complimentaryLabel": "+ COMPLIMENTARY",
+      "overview": "DGCA-aligned CPL ground training. Training aircraft pathway: Diamond DA40 or Cessna 172. Foundation Course included free."
+    },
+    {
+      "id": "rtr-course-examination",
+      "courseNumber": "05",
+      "name": "RTR Course & Examination",
+      "category": "Admission Programme",
+      "duration": "40 Days",
+      "shortIntro": "Radio Telephony Restricted course and examination.",
+      "footnote": "An add-on course to either CPL programme.",
+      "eligibility": "Candidates preparing for WPC RTR (Aero) licensing.",
+      "learningAreas": [],
+      "syllabusSections": [
+        {
+          "title": "PART 1 – WRITTEN AND THEORY EXAM",
+          "startNumber": 1,
+          "items": [
+            "Radio Telephony Rules, Regulations and Procedures.",
+            "Aviation Communication Theory and Terminology."
+          ]
+        },
+        {
+          "title": "PART 2 – PRACTICAL / ORAL EXAM",
+          "startNumber": 1,
+          "items": [
+            "Practical Radio Communication and Standard Phraseology.",
+            "Oral Assessment on Aviation Communication Procedures."
+          ]
+        }
+      ],
+      "overview": "Radio Telephony Restricted course and examination. An add-on course to either CPL programme."
+    },
+    {
+      "id": "airline-preparation-course",
+      "courseNumber": "06",
+      "name": "Airline Preparation Course",
+      "category": "Admission Programme",
+      "duration": "2–3 Months",
+      "shortIntro": "Airline selection preparation covering:",
+      "eligibility": "CPL holders preparing for commercial airline selection.",
+      "learningAreas": [
+        "Crash course covering CPL subjects.",
+        "Mock psychometry.",
+        "Skill tests.",
+        "Mock group discussions.",
+        "Interview preparation."
+      ],
+      "overview": "Crash course covering CPL subjects, mock psychometry, skill tests, mock group discussions, and interview preparation."
+    },
+    {
+      "id": "bridge-course",
+      "courseNumber": "07",
+      "name": "Bridge Course",
+      "category": "Admission Programme",
+      "duration": "15–25 Days",
+      "shortIntro": "Preparation before joining a flight academy, including:",
+      "eligibility": "Students preparing to commence flight training.",
+      "learningAreas": [
+        "Documentation.",
+        "Basic flying rules.",
+        "Cockpit familiarisation."
+      ],
+      "highlightNote": "Complimentary for Airways Aviation Students.",
+      "overview": "Preparation before joining a flight academy, including documentation, basic flying rules, and cockpit familiarisation."
+    }
+  ],
+  "alumniNote": "Verified graduate profiles and confirmed aviation placements, editable directly by the marketing team.",
+  "alumni": [
+    {
+      "id": "alumni-slot-1",
+      "name": "Verified Alumni Profile — Slot 01",
+      "courseCompleted": "CPL / DGCA Ground School",
+      "organisation": "Verified Airline (Editable)",
+      "designation": "First Officer (Editable)",
+      "achievement": "Editable verified milestone and placement record.",
+      "testimonial": "",
+      "photoUrl": "",
+      "isVerifiedPlaceholder": true
+    },
+    {
+      "id": "alumni-slot-2",
+      "name": "Verified Alumni Profile — Slot 02",
+      "courseCompleted": "DGCA Ground School & RTR",
+      "organisation": "Verified Aviation Employer (Editable)",
+      "designation": "Flight Crew (Editable)",
+      "achievement": "Editable verified exam and rating milestone.",
+      "testimonial": "",
+      "photoUrl": "",
+      "isVerifiedPlaceholder": true
+    },
+    {
+      "id": "alumni-slot-3",
+      "name": "Verified Alumni Profile — Slot 03",
+      "courseCompleted": "Foundation & CPL Pathway",
+      "organisation": "Verified Aviation Organisation (Editable)",
+      "designation": "Commercial Pilot (Editable)",
+      "achievement": "Editable verified graduate profile and career summary.",
+      "testimonial": "",
+      "photoUrl": "",
+      "isVerifiedPlaceholder": true
+    },
+    {
+      "id": "alumni-slot-4",
+      "name": "Verified Alumni Profile — Slot 04",
+      "courseCompleted": "DGCA Ground School",
+      "organisation": "Verified Aviation Organisation (Editable)",
+      "designation": "Aviation Professional (Editable)",
+      "achievement": "Editable verified alumni achievement slot.",
+      "testimonial": "",
+      "photoUrl": "",
+      "isVerifiedPlaceholder": true
+    }
+  ],
+  "stories": [
+    {
+      "id": "story-1",
+      "studentName": "Verified Cadet Milestone — Slot 01",
+      "milestoneTitle": "DGCA Ground Examination Clearance",
+      "careerJourney": "Structured classroom progression across Navigation, Meteorology, and Regulations.",
+      "currentStatus": "Confirmed Milestone (Editable)",
+      "photoUrl": "/src/assets/images/cessna_172_cockpit_1795677426014.jpg",
+      "videoUrl": "",
+      "isVerifiedPlaceholder": true
+    },
+    {
+      "id": "story-2",
+      "studentName": "Verified Cadet Milestone — Slot 02",
+      "milestoneTitle": "Commercial Pilot Licence Progression",
+      "careerJourney": "Solo consolidation, cross-country hours, and commercial flight skill checks.",
+      "currentStatus": "CPL Attainment (Editable)",
+      "photoUrl": "/src/assets/images/metric_glass_cockpit_1794825508212.jpg",
+      "videoUrl": "",
+      "isVerifiedPlaceholder": true
+    },
+    {
+      "id": "story-3",
+      "studentName": "Verified Cadet Milestone — Slot 03",
+      "milestoneTitle": "Airline & Operations Readiness",
+      "careerJourney": "Simulator proficiency, RTR licensing, and entry into commercial aviation.",
+      "currentStatus": "Industry Transition (Editable)",
+      "photoUrl": "/src/assets/images/metric_aviation_crew_1794825507656.jpg",
+      "videoUrl": "",
+      "isVerifiedPlaceholder": true
+    }
+  ],
+  "testimonialVideos": [
+    {
+      "id": "video-slot-1",
+      "videoUrl": "https://www.youtube.com/embed/wIhx-27g8sk",
+      "studentName": "Student Testimonial 01",
+      "description": "Airways Aviation Academy – Hyderabad"
+    },
+    {
+      "id": "video-slot-2",
+      "videoUrl": "https://www.youtube.com/embed/YoiXUQDlxjU",
+      "studentName": "Student Testimonial 02",
+      "description": "Airways Aviation Academy – Hyderabad"
+    },
+    {
+      "id": "video-slot-3",
+      "videoUrl": "https://www.youtube.com/embed/Nikz3X4IEak",
+      "studentName": "Student Testimonial 03",
+      "description": "Airways Aviation Academy – Hyderabad"
+    }
+  ],
+  "videoTestimonialUrl": "",
+  "globalPresenceNote": "Click any highlighted region to view our Hyderabad campus or editable international network locations.",
+  "globalLocations": [
+    {
+      "id": "hyderabad-india",
+      "country": "India",
+      "city": "Hyderabad (Banjara Hills)",
+      "classification": "Hyderabad Academy",
+      "coordinates": [
+        78.4347,
+        17.4156
+      ],
+      "description": "Dedicated DGCA Ground School classrooms, student briefings, and admissions counselling in Banjara Hills, Hyderabad.",
+      "image": "/src/assets/images/campus_hyderabad_classroom_1794825509292.jpg",
+      "isEditablePlaceholder": false
+    },
+    {
+      "id": "australia-hub",
+      "country": "Australia",
+      "city": "International Training Network (Editable)",
+      "classification": "Global Network Location (Editable)",
+      "coordinates": [
+        153.4,
+        -28
+      ],
+      "description": "International flight training network location. Campus specifics editable via Content Manager.",
+      "image": "/src/assets/images/metric_fleet_lineup_1794825508022.jpg",
+      "isEditablePlaceholder": true
+    },
+    {
+      "id": "europe-france",
+      "country": "France",
+      "city": "European Training Network (Editable)",
+      "classification": "Global Network Location (Editable)",
+      "coordinates": [
+        3.8767,
+        43.6108
+      ],
+      "description": "European training network hub. Specific base and EASA details editable via Content Manager.",
+      "image": "/src/assets/images/metric_sky_aircraft_1794825506533.jpg",
+      "isEditablePlaceholder": true
+    },
+    {
+      "id": "europe-spain",
+      "country": "Spain",
+      "city": "Iberian Training Network (Editable)",
+      "classification": "Global Network Location (Editable)",
+      "coordinates": [
+        -0.3763,
+        39.4699
+      ],
+      "description": "European flight operations hub. Verified campus particulars editable via Content Manager.",
+      "image": "/src/assets/images/hero_aircraft_flight_1794825507022.jpg",
+      "isEditablePlaceholder": true
+    },
+    {
+      "id": "uk-network",
+      "country": "United Kingdom",
+      "city": "UK Aviation Network (Editable)",
+      "classification": "Global Network Location (Editable)",
+      "coordinates": [
+        -1.31,
+        51.83
+      ],
+      "description": "UK theoretical and aviation training location within the global network.",
+      "image": "/src/assets/images/metric_flight_simulator_1794825509313.jpg",
+      "isEditablePlaceholder": true
+    },
+    {
+      "id": "middle-east-network",
+      "country": "United Arab Emirates",
+      "city": "Middle East Network (Editable)",
+      "classification": "Global Network Location (Editable)",
+      "coordinates": [
+        55.2708,
+        25.2048
+      ],
+      "description": "Regional aviation pathway office supporting students across the Middle East and South Asia.",
+      "image": "/src/assets/images/metric_aviation_crew_1794825507656.jpg",
+      "isEditablePlaceholder": true
+    }
+  ],
+  "facilities": [
+    {
+      "id": "fac-classroom",
+      "title": "Hyderabad Ground School Classroom",
+      "category": "Banjara Hills Campus",
+      "caption": "Structured instructional space with aeronautical route displays.",
+      "image": "/src/assets/images/campus_hyderabad_classroom_1794825509292.jpg"
+    },
+    {
+      "id": "fac-simulator",
+      "title": "Flight Simulation Bay",
+      "category": "Simulation Environment",
+      "caption": "Enclosed flight deck simulator supporting IFR and procedural checks.",
+      "image": "/src/assets/images/metric_flight_simulator_1794825509313.jpg"
+    },
+    {
+      "id": "fac-briefing",
+      "title": "Cessna 172 Cockpit Pre-Flight Briefing",
+      "category": "Instructor Guidance",
+      "caption": "Checklist discipline and cockpit familiarisation led by experienced instructors.",
+      "image": "/src/assets/images/cessna_172_cockpit_1795677426014.jpg"
+    },
+    {
+      "id": "fac-cockpit",
+      "title": "Glass-Cockpit Avionics",
+      "category": "Flight Deck",
+      "caption": "Digital flight instrumentation preparing cadets for modern airliners.",
+      "image": "/src/assets/images/metric_glass_cockpit_1794825508212.jpg"
+    },
+    {
+      "id": "fac-apron",
+      "title": "International Flight Line",
+      "category": "Global Operations",
+      "caption": "Standardised training aircraft parked along international academy aprons.",
+      "image": "/src/assets/images/metric_fleet_lineup_1794825508022.jpg"
+    },
+    {
+      "id": "fac-operations",
+      "title": "Crew & Ramp Readiness",
+      "category": "Aviation Standards",
+      "caption": "Airside discipline across flight crew, cabin, and maintenance operations.",
+      "image": "/src/assets/images/metric_aviation_crew_1794825507656.jpg"
+    }
+  ],
+  "events": [
+    {
+      "id": "evt-seminar",
+      "title": "Aviation Career Awareness Seminar",
+      "eventType": "Seminar",
+      "dateLabel": "Hyderabad Campus",
+      "caption": "Orientation on DGCA licensing, medicals, and CPL pathways.",
+      "image": "/src/assets/images/campus_hyderabad_classroom_1794825509292.jpg"
+    },
+    {
+      "id": "evt-workshop",
+      "title": "Navigation & Flight Planning Workshop",
+      "eventType": "Workshop",
+      "dateLabel": "Academic Session",
+      "caption": "Chart plotting, CRP-5 drills, and weather briefing practice.",
+      "image": "/src/assets/images/cessna_172_cockpit_1795677426014.jpg"
+    },
+    {
+      "id": "evt-sim-session",
+      "title": "Instrument Approach Familiarisation",
+      "eventType": "Simulation",
+      "dateLabel": "Training Bay",
+      "caption": "Guided ILS procedures and cockpit resource management.",
+      "image": "/src/assets/images/metric_flight_simulator_1794825509313.jpg"
+    },
+    {
+      "id": "evt-apron-visit",
+      "title": "Aircraft Walk-Around Exposure",
+      "eventType": "Flight Line",
+      "dateLabel": "Field Activity",
+      "caption": "Pre-flight inspection and cockpit ergonomics orientation.",
+      "image": "/src/assets/images/metric_fleet_lineup_1794825508022.jpg"
+    }
+  ],
+  "whyChoose": [],
+  "contact": {
+    "academyName": "Airways Aviation Academy – Hyderabad",
+    "addressLines": [
+      "Unit #B3, Second Floor,",
+      "Spaces & More Business Park,",
+      "Banjara Hills,",
+      "Hyderabad – 500 034."
+    ],
+    "phones": [
+      "+91 83413 02965",
+      "+91 97030 00737"
+    ],
+    "email": "india@airwaysaviation.com",
+    "website": "https://airwaysaviation.com/country/india/",
+    "instagramHandle": "@airwaysaviation.in",
+    "instagramUrl": "https://www.instagram.com/airwaysaviation.in/",
+    "whatsappNumber": "918341302965",
+    "coordinates": {
+      "lat": 17.4252741,
+      "lng": 78.4234044
+    },
+    "placeId": "ChIJA8HHpaaRyzsR86QIKSbk1ms",
+    "mapLocationLabel": "Road No. 2, Banjara Hills, Hyderabad, Telangana, India (Near Annapurna Studios)"
+  },
+  "webhookUrl": ""
+}

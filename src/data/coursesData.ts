@@ -1,0 +1,170 @@
+import type { CourseProgramItem } from '../types/academy';
+
+export const COURSES_NOTE =
+  'Hover over or tap any course card to view full programme details and requirements.';
+
+export const COURSES_DATA: CourseProgramItem[] = [
+  {
+    id: 'foundation-course',
+    courseNumber: '01',
+    name: 'Foundation Course',
+    category: 'Admission Programme',
+    duration: '30–35 Business Days',
+    shortIntro: 'Aviation basics for everyone, with no age limit.',
+    footnote: 'Free with CPL Abroad or CPL DGCA.',
+    eligibility: 'Open to everyone, with no age limit.',
+    learningAreas: [],
+    subjectsHeading: 'FOUNDATION COURSE SUBJECTS (9 SUBJECTS)',
+    subjects: [
+      'Aerodynamics',
+      'Aircraft Systems',
+      'Aviation Weather',
+      'Navigation',
+      'Flight Rules and Air Law',
+      'Radio Communication and ATC',
+      'Aviation English',
+      'Operations and Performance',
+      'Flight Simulator Training',
+    ],
+    overview: 'Aviation basics for everyone, with no age limit. Free with CPL Abroad or CPL DGCA.',
+  },
+  {
+    id: 'cadet-preparation-program',
+    courseNumber: '02',
+    name: 'Cadet Preparation Program',
+    category: 'Admission Programme',
+    duration: '2–3 Months',
+    shortIntro: 'Preparation for airline cadet selection, including:',
+    eligibility: 'Aspiring cadets preparing for airline cadet programmes.',
+    learningAreas: [
+      'Maths',
+      'Physics',
+      'English',
+      'Aptitude',
+      'ADAPT or Compass skill tests',
+      'Mock group discussions',
+      'Interview preparation',
+    ],
+    overview:
+      'Preparation for airline cadet selection covering Maths, Physics, English, Aptitude, ADAPT or Compass skill tests, mock group discussions, and interview preparation.',
+  },
+  {
+    id: 'cpl-abroad',
+    courseNumber: '03',
+    name: 'CPL Abroad',
+    category: 'Admission Programme',
+    duration: '4 Months',
+    shortIntro: 'CPL ground training for flying overseas.',
+    footnote: 'Foundation Course included free.',
+    eligibility: '10+2 with Physics & Mathematics and Aviation Medical.',
+    learningAreas: [],
+    subjectsHeading: 'CPL ABROAD – 3+1 SUBJECTS',
+    syllabusSections: [
+      {
+        title: '3 CORE SUBJECTS',
+        startNumber: 1,
+        items: [
+          'Air Navigation',
+          'Aviation Meteorology',
+          'Air Regulations',
+        ],
+      },
+      {
+        title: '+1 COMPLIMENTARY SUBJECT',
+        startNumber: 4,
+        highlight: true,
+        items: ['Technical Specific'],
+      },
+    ],
+    overview: 'CPL ground training for flying overseas. Foundation Course included free.',
+  },
+  {
+    id: 'cpl-dgca-oriented',
+    courseNumber: '04',
+    name: 'CPL DGCA-Oriented',
+    category: 'Admission Programme',
+    duration: '6–7 Months',
+    shortIntro: 'DGCA-aligned CPL ground training.',
+    footnote: 'Training aircraft pathway: Diamond DA40 or Cessna 172. Foundation Course included free.',
+    eligibility: '10+2 with Physics & Mathematics and DGCA Class 1/2 Medical.',
+    learningAreas: [],
+    subjectsHeading: 'DGCA Ground School Subjects',
+    subjects: [
+      'Air Regulations',
+      'Air Navigation',
+      'Aviation Meteorology',
+      'Technical General',
+      'Technical Specific',
+    ],
+    complimentarySubject: 'Technical Specific',
+    complimentaryLabel: '+ COMPLIMENTARY',
+    overview:
+      'DGCA-aligned CPL ground training. Training aircraft pathway: Diamond DA40 or Cessna 172. Foundation Course included free.',
+  },
+  {
+    id: 'rtr-course-examination',
+    courseNumber: '05',
+    name: 'RTR Course & Examination',
+    category: 'Admission Programme',
+    duration: '40 Days',
+    shortIntro: 'Radio Telephony Restricted course and examination.',
+    footnote: 'An add-on course to either CPL programme.',
+    eligibility: 'Candidates preparing for WPC RTR (Aero) licensing.',
+    learningAreas: [],
+    syllabusSections: [
+      {
+        title: 'PART 1 – WRITTEN AND THEORY EXAM',
+        startNumber: 1,
+        items: [
+          'Radio Telephony Rules, Regulations and Procedures.',
+          'Aviation Communication Theory and Terminology.',
+        ],
+      },
+      {
+        title: 'PART 2 – PRACTICAL / ORAL EXAM',
+        startNumber: 1,
+        items: [
+          'Practical Radio Communication and Standard Phraseology.',
+          'Oral Assessment on Aviation Communication Procedures.',
+        ],
+      },
+    ],
+    overview:
+      'Radio Telephony Restricted course and examination. An add-on course to either CPL programme.',
+  },
+  {
+    id: 'airline-preparation-course',
+    courseNumber: '06',
+    name: 'Airline Preparation Course',
+    category: 'Admission Programme',
+    duration: '2–3 Months',
+    shortIntro: 'Airline selection preparation covering:',
+    eligibility: 'CPL holders preparing for commercial airline selection.',
+    learningAreas: [
+      'Crash course covering CPL subjects.',
+      'Mock psychometry.',
+      'Skill tests.',
+      'Mock group discussions.',
+      'Interview preparation.',
+    ],
+    overview:
+      'Crash course covering CPL subjects, mock psychometry, skill tests, mock group discussions, and interview preparation.',
+  },
+  {
+    id: 'bridge-course',
+    courseNumber: '07',
+    name: 'Bridge Course',
+    category: 'Admission Programme',
+    duration: '15–25 Days',
+    shortIntro: 'Preparation before joining a flight academy, including:',
+    eligibility: 'Students preparing to commence flight training.',
+    learningAreas: [
+      'Documentation.',
+      'Basic flying rules.',
+      'Cockpit familiarisation.',
+    ],
+    highlightNote: 'Complimentary for Airways Aviation Students.',
+    overview:
+      'Preparation before joining a flight academy, including documentation, basic flying rules, and cockpit familiarisation.',
+  },
+];
